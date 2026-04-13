@@ -30,6 +30,30 @@
       "repolex:graphType": "tag",
       "repolex:graphFilePath": "tag/tag.nq.gz",
       "repolex:graphFileSize": 297
+    },
+    {
+      "@type": "repolex:GraphFile",
+      "repolex:graphType": "repolex",
+      "repolex:graphFilePath": "aggregate/repolex/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee",
+      "repolex:graphFileSize": 4096
+    },
+    {
+      "@type": "repolex:GraphFile",
+      "repolex:graphType": "ast",
+      "repolex:graphFilePath": "aggregate/ast/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee",
+      "repolex:graphFileSize": 4096
+    },
+    {
+      "@type": "repolex:GraphFile",
+      "repolex:graphType": "lsp",
+      "repolex:graphFilePath": "aggregate/lsp/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee.nq.gz",
+      "repolex:graphFileSize": 10131
+    },
+    {
+      "@type": "repolex:GraphFile",
+      "repolex:graphType": "dep",
+      "repolex:graphFilePath": "dep/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee.nq.gz",
+      "repolex:graphFileSize": 608
     }
   ],
   "repolex:parseStatus": "parsed",
