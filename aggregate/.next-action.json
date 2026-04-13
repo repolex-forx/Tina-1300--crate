@@ -1,9 +1,9 @@
 {
   "next_action": "enrich",
-  "phase_completed": "ast",
+  "phase_completed": "ast_skipped",
   "commit_sha": "103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee",
-  "ts": "2026-04-13T10:04:45Z",
+  "ts": "2026-04-13T10:09:22Z",
   "chunks": 1,
-  "triples": 6329,
+  "triples": 0,
   "skip_lsp": false
 }
