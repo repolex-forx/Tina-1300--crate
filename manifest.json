@@ -1,0 +1,29 @@
+{
+  "manifest_version": "1.0",
+  "org": "Tina-1300",
+  "repo": "crate",
+  "versions": [
+    {
+      "commit": "103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee",
+      "parsed_at": "2026-04-13T09:59:51.931022+00:00",
+      "tag": "v0.1.1",
+      "filetree": "filetree/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee.nq.gz",
+      "blobs": [
+        "blob/68122895b82218e90c761b89a214658405fe8b2d.nq.gz",
+        "blob/15ff852b8ed4a942c1f449bf98b59f5be744be36.nq.gz",
+        "blob/21190da42c2dc353751010a47e51b2d9965f410e.nq.gz",
+        "blob/c6ad7872b4ec4884c7ee2dde5458824fb6c21832.nq.gz",
+        "blob/115021c0d76fc10a1d9193795cf1ff93d5c1e994.nq.gz",
+        "blob/1b5f093105ab6485b3542c5b19a2d95efc6e09b0.nq.gz",
+        "blob/2f5ba8719d3ffcc639a3654abf5caf3c5f391e19.nq.gz",
+        "blob/b38e70cb209f293c9f9988fcc2c699699eb1d7a2.nq.gz",
+        "blob/ea8c4bf7f35f6f77f75d92ad8ce8349f6e81ddba.nq.gz",
+        "blob/16a9bc7df1150f8bdba38aaf2556b3d3c1e018e7.nq.gz",
+        "blob/6cdff36ed5956b7bad1697d5592b380673090f37.nq.gz"
+      ]
+    }
+  ],
+  "commit": "commit/commit.nq.gz",
+  "branch": "branch/branch.nq.gz",
+  "tag": "tag/tag.nq.gz"
+}
