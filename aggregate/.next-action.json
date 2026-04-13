@@ -2,7 +2,7 @@
   "next_action": "done",
   "phase_completed": "combine",
   "commit_sha": "103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee",
-  "ts": "2026-04-13T10:23:21Z",
+  "ts": "2026-04-13T10:28:13Z",
   "total_triples": 2252,
   "manifest": "/home/runner/work/forx/forx/storage/manifest.json"
 }
