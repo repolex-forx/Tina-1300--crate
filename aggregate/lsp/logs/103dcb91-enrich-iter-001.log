@@ -1,0 +1,16 @@
+[2026-04-13T10:13:57Z] === ENRICH ITERATION 1 START | repo=Tina-1300/crate sha=103dcb91 ===
+[2026-04-13T10:13:57Z] [iter=1] PHASE START: enrich repo=Tina-1300/crate sha=103dcb91 runlog=/home/runner/work/forx/forx/storage/aggregate/lsp/logs/103dcb91-enrich-iter-001.log output=/home/runner/work/forx/forx/storage/aggregate/lsp/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee.nq.gz
+[2026-04-13T10:13:59Z] [iter=1] Step 1: Loading AST into disk-backed store mem_mb=78 MB
+[2026-04-13T10:13:59Z] [iter=1] AST store loaded triples=6329 load_secs=0 mem_mb=93 MB
+[2026-04-13T10:13:59Z] [iter=1] Step 2: Finding LSP targets mem_mb=93 MB
+[2026-04-13T10:13:59Z] [iter=1] LSP targets found call_sites=74 imports=6 extends=0 implements=0 secs=0
+[2026-04-13T10:13:59Z] [iter=1] Step 2.7: Building position index (one-shot, shared across resolvers) mem_mb=93 MB
+[2026-04-13T10:13:59Z] [iter=1] Position index built positions=418 nodes_with_types=538 secs=0 mem_mb=93 MB
+[2026-04-13T10:13:59Z] [iter=1] Step 3: Starting LSP resolution mem_mb=93 MB already_completed_types=[] already_completed_files=0
+[2026-04-13T10:13:59Z] [iter=1] Resolving target type target_type=call_site count=74
+[2026-04-13T10:14:14Z] [iter=1] Target type resolved target_type=call_site resolved=46 errors=26 secs=14 mem_mb=93 MB
+[2026-04-13T10:14:14Z] [iter=1] Resolving target type target_type=import_statement count=6
+[2026-04-13T10:14:22Z] [iter=1] Target type resolved target_type=import_statement resolved=6 errors=0 secs=9 mem_mb=93 MB
+[2026-04-13T10:14:30Z] [iter=1] Step 5: Writing final enrichment file triples=770
+[2026-04-13T10:14:30Z] [iter=1] Enrichment file written path=/home/runner/work/forx/forx/storage/aggregate/lsp/103dcb917d8c1814e8a1dbf1d08ad2ea92b08aee.nq.gz size_kb=9
+[2026-04-13T10:14:30Z] [iter=1] PHASE END: enrich elapsed_s=34 elapsed_min=0.6 total_triples=770
